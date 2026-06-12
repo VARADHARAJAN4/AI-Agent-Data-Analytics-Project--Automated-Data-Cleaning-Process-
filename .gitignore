@@ -1,0 +1,27 @@
+# secrets – never commit
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# data & outputs
+data/input/*
+data/output/*
+data/backup/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+!data/backup/.gitkeep
+reports/
+logs/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
